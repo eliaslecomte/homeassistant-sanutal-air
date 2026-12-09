@@ -37,5 +37,5 @@ Track the PR checks and address reviewer feedback when submission is made.
 ## Compatibility follow-up
 
 The declared compatibility floor is Home Assistant 2026.3.0. Installed behavior is
-confirmed on 2026.10.0; the pinned automated harness uses 2026.10.0b4. Testing the
-minimum version is a remaining compatibility task, not a completed verification.
+confirmed on 2026.10.0. The pinned automated harness uses 2026.10.4. The declared
+minimum still needs testing.

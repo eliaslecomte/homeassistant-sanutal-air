@@ -130,11 +130,11 @@ python3.14 -m venv .venv
 .venv/bin/pytest -q
 ```
 
-The pinned test harness uses Home Assistant 2026.10.0b4. The configured compatibility
-floor is 2026.3.0; earlier versions and the minimum version have not yet been tested.
-The 27 automated tests pass, along with Ruff and direct hassfest validation.
-Tests cover HTML parsing, HTTP requests, setup/discovery, duplicates, reconfiguration,
-entity control, availability recovery, and unloading. CI also runs hassfest and HACS repository validation.
+The pinned test harness uses Home Assistant 2026.10.4. The configured compatibility
+floor is 2026.3.0, which still needs testing. The automated tests cover HTML parsing,
+HTTP requests, setup/discovery, duplicates, reconfiguration, entity control,
+availability recovery, and unloading. CI also runs hassfest and HACS repository
+validation.
 A live test on 2026-10-07 read initial position 3, successfully selected and read back
 positions 1, 2, 3, and 4, then restored and confirmed position 3.
 Installed on Home Assistant OS / Core 2026.10.0: Zeroconf setup succeeded, the
