@@ -18,4 +18,7 @@ through HACS. It reads the unit's local HTML interface; there is no API.
 - Do not change the integration `version`, tag or publish a release unless
   asked. Never send commands to a real unit or a live Home Assistant to test.
 
+Before finishing work, follow the
+[apply-guidelines skill](.agents/skills/apply-guidelines/SKILL.md).
+
 Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
