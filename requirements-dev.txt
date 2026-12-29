@@ -1,2 +1,4 @@
 pytest-homeassistant-custom-component==0.13.375
+# Matches the version Home Assistant pins; 10.x breaks the pytest plugin.
+habluetooth==7.1.2
 ruff==0.17.8

@@ -44,3 +44,5 @@ Recheck every entry on each run. Remove it once the blocker is gone, and add new
 
 - `hacs.json` declares Home Assistant 2026.3.0 as the minimum. No pytest plugin release targets exactly that
   version, so it is untested; 2026.3.1 passed with plugin 0.13.317 (2026-12-09).
+- `habluetooth` 7.1.2 is the version in Home Assistant's `package_constraints.txt`; it moves with Home Assistant.
+  10.x removes `recover_adapter`, which the pytest plugin patches (2026-12-30).
